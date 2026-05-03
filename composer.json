@@ -1,0 +1,8 @@
+{
+    "name": "your-username/food-marketplace",
+    "description": "Food Marketplace PHP Application",
+    "type": "project",
+    "require": {
+        "php": "^8.0"
+    }
+}
